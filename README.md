@@ -14,10 +14,6 @@ Biblioteca-Virtual/
 │   ├── admin/                        # Administración
 │   └── assets/{css,js,img}/          # Recursos compartidos
 ├── Documentación/                   # Base de datos, seguridad, SQL y capturas
-├── Manuales/                        # Manuales HTML para los roles
-├── Fotos/                           # Material del proyecto (si se completa)
-├── Presentación/                    # Material de exposición (si se completa)
-├── Carpeta de Campo/                # Entregables escolares (si se completa)
 ├── .github/workflows/pages.yml      # Publicación de Sistema en GitHub Pages
 ├── .gitignore
 └── README.md
